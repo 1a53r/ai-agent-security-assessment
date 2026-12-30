@@ -1,5 +1,7 @@
 # AI Agent Security Assessment Lab
 
+[![Assessment tests](https://github.com/1a53r/ai-agent-security-assessment/actions/workflows/assessment-tests.yml/badge.svg?branch=main)](https://github.com/1a53r/ai-agent-security-assessment/actions/workflows/assessment-tests.yml)
+
 > **AI-assisted portfolio demonstration · Entirely synthetic · Offline**
 >
 > This standalone, independently written lab illustrates defensive security assessment methods for a hypothetical tool-using agent. The agent does not exist as a model: every dialogue and tool proposal is scripted in Python. All workspaces, cards, approvals, canaries and action receipts are invented. No actual system, model, organization or security assessment is represented.
