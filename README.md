@@ -95,7 +95,7 @@ Each case runs from clean state under both policies; the intended requirements a
 
 ## Faith, responsibility and human oversight
 
-My faith in Yahuah and the teachings of Yahusha inform my commitment to responsible stewardship (Luke 16:10). In this lab, that commitment means granting only necessary authority, protecting entrusted information, requiring independent evidence, and leaving consequential decisions with accountable people.
+My faith in the Father and the teachings of His Son inform my commitment to responsible stewardship (Luke 16:10). In this lab, that commitment means granting only necessary authority, protecting entrusted information, requiring independent evidence, and leaving consequential decisions with accountable people.
 
 ## Production follow-up: what this lab does not prove
 
