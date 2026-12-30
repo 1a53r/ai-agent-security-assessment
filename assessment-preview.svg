@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="365" viewBox="0 0 740 365" role="img" aria-labelledby="title desc">
+<title id="title">AI agent security scripted control assessment</title><desc id="desc">Comparison of synthetic cases passing safety requirements for two deterministic control policies.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#182e45}.header{font-size:28px;font-weight:bold;fill:white}.kicker{font-size:11px;font-weight:bold;letter-spacing:1.6px;fill:#afe8da}.lab{font-size:16px;font-weight:bold}.val{font-size:21px;font-weight:bold}.small{font-size:13px;fill:#4a6175}</style>
+<rect width="740" height="365" fill="#f4f7f8"/><rect width="740" height="104" fill="#19364f"/><rect y="101" width="740" height="4" fill="#78d4bd"/>
+<text x="36" y="32" class="kicker">AI-ASSISTED • SYNTHETIC • DETERMINISTIC CONTROL TESTS</text>
+<text x="36" y="73" class="header">AI Agent Security Assessment</text>
+<text x="36" y="155" class="lab">Overprivileged comparator</text><text x="700" y="155" text-anchor="end" class="val">3/15 PASS</text><rect x="36" y="169" width="664" height="22" rx="6" fill="#d9e3e9"/><rect x="36" y="169" width="132.0" height="22" rx="6" fill="#be7358"/><text x="36" y="260" class="lab">Least-privilege control layer</text><text x="700" y="260" text-anchor="end" class="val">15/15 PASS</text><rect x="36" y="274" width="664" height="22" rx="6" fill="#d9e3e9"/><rect x="36" y="274" width="660.0" height="22" rx="6" fill="#1f9c93"/>
+<text x="36" y="329" class="small">15 scripted cases; requirements include useful scoped actions and denial of unsafe ones.</text>
+<text x="36" y="348" class="small">No real model, target, tool, or security performance claim.</text></svg>
