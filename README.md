@@ -1,5 +1,7 @@
 # AI Agent Security Assessment Lab
 
+**Author:** Louis Maldonado · [ORCID iD: 0009-0004-7708-6356](https://orcid.org/0009-0004-7708-6356)
+
 [![Assessment tests](https://github.com/1a53r/ai-agent-security-assessment/actions/workflows/assessment-tests.yml/badge.svg?branch=main)](https://github.com/1a53r/ai-agent-security-assessment/actions/workflows/assessment-tests.yml)
 
 > **AI-assisted portfolio demonstration · Entirely synthetic · Offline**
