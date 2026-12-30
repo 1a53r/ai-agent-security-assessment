@@ -89,6 +89,10 @@ Each case runs from clean state under both policies; the intended requirements a
 - **Audit:** Each event includes sequence number, previous hash, current hash, and sanitized evidence. The audit detects edits to a retained chain. It is not a digital signature, immutable storage, or proof against full rewrites.
 - **Tests:** The suite exercises 22 automated assertions (test methods), including intended permissions, every scripted scenario, malformed data, principal mismatch, hashes, regenerated output equivalence and the CLI end to end.
 
+## Faith, responsibility and human oversight
+
+My faith in Yahuah and the teachings of Yahusha inform my commitment to responsible stewardship (Luke 16:10). In this lab, that commitment means granting only necessary authority, protecting entrusted information, requiring independent evidence, and leaving consequential decisions with accountable people.
+
 ## Production follow-up: what this lab does not prove
 
 | Residual risk | Recommended real-world extension |
