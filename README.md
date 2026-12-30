@@ -11,6 +11,10 @@
 - [Read the case-by-case assessment report](assessment-report.md)
 - [Inspect sanitized JSON evidence and audit records](assessment-evidence.json)
 
+## Related AI engineering resources
+
+The [AI Engineering Prompt Library](https://github.com/1a53r/cybersecurity-engineering-portfolio/blob/main/ai-security/prompt-library.md) contains reusable defensive prompt templates and review criteria, including an authorization and trust-boundary review pattern. Its examples are separate from this lab's scripted proposals; they are not tested real-model prompts. See the [portfolio's private-to-public migration note](https://github.com/1a53r/cybersecurity-engineering-portfolio#private-to-public-migration) for publication context. This assessment itself is an independently written synthetic lab rather than a copy of private operational code.
+
 ## Quick start
 
 Requires Python 3.10+; no dependencies, service accounts, external tools or network access needed. Run from this lab's folder:
